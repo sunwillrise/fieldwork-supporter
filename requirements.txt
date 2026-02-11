@@ -1,0 +1,8 @@
+streamlit
+streamlit-folium
+folium
+requests
+google-cloud-aiplatform
+pandas
+fpdf2
+python-dotenv
